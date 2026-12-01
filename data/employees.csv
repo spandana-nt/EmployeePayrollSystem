@@ -1,0 +1,6 @@
+EmployeeID,Name,Department,Designation,GrossSalary,EmploymentStatus
+EMP001,Rahul,IT,Developer,30000,Active
+EMP002,Arun,Support,Technician,20000,Active
+EMP003,Arun,Support,Technician,20000,Active
+EMP004,Ravi,HR,Manager,40000,Active
+EMP005,Kiran,IT,Developer,20000,Inactive
