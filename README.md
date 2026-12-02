@@ -96,3 +96,27 @@ CodeNova Java Internship Participant
 
 ## Project
 Employee Payroll & Attendance System
+---
+
+## Project Screenshots
+
+### 1. Main Menu
+![Main Menu](screenshots/01_Main_Menu.png)
+
+### 2. Add Full-Time Employee
+![Add Full-Time Employee](screenshots/02_Add_Full_Time_Employee.png)
+
+### 3. Add Hourly Employee
+![Add Hourly Employee](screenshots/03_Add_Hourly_Employee.png)
+
+### 4. Search Employee
+![Search Employee](screenshots/04_Search_Employee.png)
+
+### 5. Filter by Department
+![Filter by Department](screenshots/05_Filter_By_Department.png)
+
+### 6. Filter by Employment Status
+![Filter by Status](screenshots/06_Filter_By_Status.png)
+
+### 7. Filter by Designation
+![Filter by Designation](screenshots/07_Filter_By_Designation.png)
